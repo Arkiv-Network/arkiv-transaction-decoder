@@ -49,15 +49,15 @@ bun start          # listens on :3000, override with PORT=...
 ## Docker
 
 ```sh
-docker build -t arkiv-transaction-decoder:v0.2.0 .
-docker run --rm -p 3000:3000 arkiv-transaction-decoder:v0.2.0
+docker build -t arkiv-transaction-decoder:v0.2.3 .
+docker run --rm -p 3000:3000 arkiv-transaction-decoder:v0.2.3
 ```
 
-Pushing a Git tag such as `v0.2.0` builds and publishes the image to GitHub Container Registry:
+Pushing a Git tag such as `v0.2.3` builds and publishes the image to GitHub Container Registry:
 
 ```sh
-git tag v0.2.0
-git push origin v0.2.0
+git tag v0.2.3
+git push origin v0.2.3
 ```
 
 ## API
@@ -73,7 +73,7 @@ Returns the service name and version:
 ```json
 {
   "service": "arkiv-transaction-decoder",
-  "version": "v0.2.0"
+  "version": "v0.2.3"
 }
 ```
 
